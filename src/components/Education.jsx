@@ -2,7 +2,7 @@ const education = [
   {
     degree: 'Master of Science in Information Technology',
     short: 'MSc IT',
-    institution: 'B.G.P.S. College, University of Mumbai',
+    institution: 'Vidyalankar School of Information Technology',
     duration: '2026 — Present',
     location: 'Mumbai, India',
     detail: 'Currently pursuing postgraduate studies, with a focus on software development, full-stack technologies, and practical projects.',
