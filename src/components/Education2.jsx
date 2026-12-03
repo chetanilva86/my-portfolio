@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+import React from "react";
+
+>>>>>>> eff91dbdc84feeb3b215ef8a455f52487952a60e
 const EDUCATION_DATA = [
   {
     degree: "Master of Science in Information Technology (MSc IT)",
