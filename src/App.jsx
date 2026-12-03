@@ -1,21 +1,13 @@
-<<<<<<< HEAD
 import { useEffect, useState } from 'react'
 import './App.css'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import About from './components/About.jsx'
-=======
-import { useEffect } from 'react'
-import './App.css'
-import Navbar from './components/Navbar.jsx'
-import Hero from './components/Hero.jsx'
->>>>>>> eff91dbdc84feeb3b215ef8a455f52487952a60e
 import Skills from './components/Skills.jsx'
 import Project from './components/Project.jsx'
 import Education from './components/Education.jsx'
 import Certificates from './components/Certificates.jsx'
 import Contact from './components/Contact.jsx'
-<<<<<<< HEAD
 
 function getInitialTheme() {
   try {
@@ -56,11 +48,6 @@ function App() {
     }
   }, [theme, hasManualTheme])
 
-=======
-import StarBackground from './components/StarBackground.jsx'
-
-function App() {
->>>>>>> eff91dbdc84feeb3b215ef8a455f52487952a60e
   useEffect(() => {
     const elements = document.querySelectorAll('.reveal')
     if (!('IntersectionObserver' in window)) {
@@ -79,7 +66,6 @@ function App() {
     return () => observer.disconnect()
   }, [])
 
-<<<<<<< HEAD
   const toggleTheme = () => { setHasManualTheme(true); setTheme((current) => current === 'dark' ? 'light' : 'dark') }
 
   return (
@@ -97,23 +83,6 @@ function App() {
       <footer className="site-footer">
         <a className="footer-brand" href="#hero"><span className="brand-mark">C.</span><strong>Chetan Ilve</strong></a>
         <span>© {new Date().getFullYear()} Chetan Ilve. All rights reserved.</span>
-=======
-  return (
-    <div className="app-shell">
-      <StarBackground />
-      <Navbar />
-      <main className="site-content">
-        <Hero />
-        <Skills />
-        <Project />
-        <Education />
-        <Certificates />
-        <Contact />
-      </main>
-      <footer className="site-footer">
-        <span>© {new Date().getFullYear()} Chetan Ilva</span>
-        <span>Designed & built with React</span>
->>>>>>> eff91dbdc84feeb3b215ef8a455f52487952a60e
         <a href="#hero">Back to top ↑</a>
       </footer>
     </div>
